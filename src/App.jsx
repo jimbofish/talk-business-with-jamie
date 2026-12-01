@@ -13,7 +13,7 @@ function App() {
         <nav>
           <Link to="/">Home</Link>
           <Link to="/lessons">Lessons</Link>
-          <a href="mailto:hello@example.com">Book a Lesson</a>
+          
         </nav>
       </header>
 
